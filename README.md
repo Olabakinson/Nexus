@@ -1,2 +1,57 @@
-# Nexus
-GRC Board Advisory Report
+```markdown
+# Nexus Financial Services: Enterprise GRC Diagnostic & Board Remediation Plan
+
+This project documents an executive **Governance, Risk, and Compliance (GRC)** diagnostic and Board-ready remediation plan for **Nexus Financial Services**, a scaling financial services organization currently operating informally without dedicated GRC teams. Prepared from `Nexus Financial Services GRC Board Advisory Report.docx`, the analysis evaluates three critical deficiencies across **Governance**, **Risk Management**, and **Compliance**, mapping each finding to industry standards including **NIST CSF 2.0**, **COSO ERM**, **ISO 31000**, and **ISO 37301**. To close these ownership gaps without slowing commercial scaling, the project delivers an eight-clause **Enterprise GRC Charter**, a five-role **RACI Matrix**, a phased **90-day implementation roadmap**, and a pre-Board **Evidence gap** discovery register.
+
+## Table of Contents
+- [Project Overview](#project-overview)
+- [Network Topology](#network-topology)
+- [Tools and Technologies](#tools-and-technologies)
+- [Configuration Steps](#configuration-steps)
+- [Results and Findings](#results-and-findings)
+- [Author](#author)
+
+## Project Overview
+**Nexus Financial Services** is expanding across management and operational tiers while operating at an **Ad-Hoc / Initial (Maturity Level 1)** control posture with no formal policy approval workflow, no standardized pre-decision risk assessment process, and no designated owner tracking regulatory obligations or statutory deadlines. Ahead of an upcoming **Board of Directors** meeting, leadership requires a practical, risk-proportionate governance structure that immediately resolves institutional risk and regulatory exposure while keeping routine commercial workflows fast enough to support continued growth. The goal of this project is to diagnose root causes across all three GRC pillars, establish single-point accountability through a Board-ratified **Enterprise GRC Charter** and **RACI Matrix**, embed lightweight governance registers into daily operations, and document all unverified institutional details as explicit **Evidence gap** items for pre-Board discovery.
+
+## Network Topology
+Because this engagement is an enterprise governance and operating-model advisory review rather than a local router or subnet lab, specific IP addressing schemes, physical network devices, core financial system architectures, and IT General Controls (**ITGCs**) are not yet documented (**Evidence gap** — scheduled for discovery in **Days 31–60**). The documented organizational governance, oversight, and technology control topology consists of the following layers aligned to the **IIA Three Lines Model**:
+
+- **Governing Body Layer (Board of Directors / Audit & Risk Committee):** Holds ultimate accountability (**A**) for ratifying the **Enterprise GRC Charter**, annual **Risk Appetite** thresholds, **Tier-1 Policies** (Enterprise Risk, Compliance, Information Security, Privacy), and **High/Critical Risk Acceptance** decisions. (Confirmation of whether a dedicated Audit & Risk Committee exists is flagged as an **Evidence gap**.)
+- **Executive Leadership Layer (CEO & Senior Executives):** Responsible (**R**) for championing the GRC Charter, enforcing **Tier-1** and **Tier-2** policies, approving operational Standard Operating Procedures (**SOPs**), and maintaining accountability for quarterly Board reporting.
+- **Second-Line Oversight Hub (Designated GRC / Compliance Lead):** Operates with direct quarterly reporting and ad-hoc critical escalation access to the Board; serves as Accountable/Responsible (**A / R**) for the **Master Regulatory Obligations Register**, **Master Compliance Calendar**, regulatory horizon scanning, and independent pre-decision risk review. Under the interim dual-role scaling model, this function is assigned to a senior **COO**, **Legal**, or **Finance** executive supported by fractional GRC advisory until a dedicated team is hired.
+- **First-Line Operations & Commercial Units (Business & Operations Leads):** Accountable (**A / R**) for initiative outcomes and submitting **Pre-Decision Risk Assessments** through a two-tier gate (fast-track `<= 48-hour` review for low-risk changes; full risk sign-off for new financial products, regulated workflows, and Tier-1 vendors).
+- **Enabling Infrastructure & Control Layer (IT, Security, Finance & External Vendors):** Consulted (**C**) on policy drafting, pre-decision cyber/financial risk screening, and regulatory tracking, and Responsible (**R**) for control testing and remediation execution across core financial systems, critical third-party vendors, and GRC tooling infrastructure (existing ticketing/collaboration platforms flagged as an **Evidence gap**).
+
+## Tools and Technologies
+- **GRC & Risk Management Frameworks:** **NIST CSF 2.0** (`GV.PO-01`, `GV.PO-02`, `GV.RR-02`, `GV.RM-01`, `GV.RM-02`, `GV.OC-03`, `ID.RA`), **COSO Enterprise Risk Management (ERM)**, **COSO Internal Control** (Principles 1 & 3), **ISO 31000** (Clauses 6.3–6.5), **ISO 37301** (Compliance Management Systems), **IIA Three Lines Model**, and **OCEG GRC Capability Model**
+- **Regulatory & Supervisory Reference Scope:** Financial supervisory expectations including **OSFI**, **FINTRAC**, **SEC**, **FCA**, and applicable provincial/state financial, **AML/KYC**, and privacy authorities (exact jurisdictional map flagged as **Evidence gap**)
+- **Governance Artifacts & Core Registers:** **Enterprise GRC Charter**, **Enterprise GRC RACI Matrix**, **Policy Management Standard**, **Centralized Policy Register**, **5x5 Risk Scoring Scale**, **Risk Appetite Statement**, **Pre-Decision Risk Assessment Template**, **Enterprise Risk Register**, **Regulatory Obligations Register**, and **Master Compliance Calendar**
+- **Collaboration & Target GRC Automation Platforms:** Existing enterprise collaboration and ticketing tools (`SharePoint`, `Jira`) for Phase 1–2 register hosting, with Phase 3 evaluation of dedicated GRC workflow platforms (**ServiceNow GRC**, **Vanta**, **Drata**)
+- **Advisory Deliverables:** `Nexus Financial Services GRC Board Advisory Report.docx` and the **Quarterly GRC Board Dashboard**
+
+## Configuration Steps
+1. **Conduct Baseline Diagnostic & Pillar Categorization:** Audited current informal operating practices across **Nexus Financial Services**, classified all three primary deficiencies under **Governance**, **Risk Management**, and **Compliance**, and flagged six undocumented institutional dependencies as **Evidence gap** items.
+2. **Execute Pre-Board Discovery (Days 1–15):** Gather all informal or draft departmental policies into a central inventory, confirm Board vs. Audit & Risk Committee reporting cadence with the Board Chair, and engage legal counsel to confirm active financial licenses, operating jurisdictions, supervisory authorities, and zero missed statutory filings.
+3. **Ratify Enterprise GRC Charter & RACI Matrix (Days 1–30 — Phase 1):** Present the eight-clause **Enterprise GRC Charter** and five-role **RACI Matrix** for formal **Board of Directors** approval, formally designate a single accountable **GRC / Compliance Lead**, adopt a standardized **5x5 risk scoring scale**, and workshop draft **Risk Appetite** thresholds with the CEO and Finance.
+4. **Launch Policy Lifecycle Governance (Days 31–60 — Phase 2):** Publish the **Policy Management Standard** separating **Tier-1** (Board-approved) and **Tier-2** (Executive-approved) policies, populate the version-controlled **Centralized Policy Register**, and initiate mandatory annual staff policy attestation.
+5. **Deploy Agile Two-Tier Pre-Decision Risk Gate (Days 31–60 — Phase 2):** Embed a proportionate risk checkpoint into business workflows requiring a lightweight one-page self-check (`<= 48-hour` SLA) for routine low-risk changes and a full cross-domain risk assessment (financial, operational, cyber, privacy, regulatory, vendor) for new products, major vendors, or regulated initiatives; populate the **Enterprise Risk Register**.
+6. **Activate Master Compliance Calendar & Horizon Scanning (Days 16–90 — Phases 2 & 3):** Map all statutory obligations to accountable operational control owners in the **Regulatory Obligations Register**, enable automated `30-day`, `14-day`, and `7-day` deadline alerts in the **Master Compliance Calendar**, and establish monthly regulatory horizon-scanning reviews.
+7. **Operationalize Assurance & Quarterly Board Reporting (Days 61–90 — Phase 3):** Institute formal **Policy Exception** and **Risk Acceptance** workflows with fixed expiration dates, conduct a 30-day operational evidence walkthrough, deliver the inaugural **Quarterly GRC Board Dashboard**, and evaluate dedicated GRC automation tooling (**ServiceNow GRC**, **Vanta**, **Drata**, or **Jira**-based registers).
+
+## Results and Findings
+- **Maturity Baseline — Ad-Hoc / Initial (Level 1):** The diagnostic confirmed a foundational GRC ownership vacuum across all three pillars, exposing **Nexus Financial Services** to compounding operational, financial, and regulatory failure as headcount and transaction volume scale.
+- **Issue 1 — Informal Policy Approval & Enforcement (`Governance` | Risk: HIGH / CRITICAL):** Lack of policy lifecycle governance, version control, and formal enforcement creates conflicting operational practices and zero management approval audit trail against **NIST CSF 2.0** (`GV.PO-01`, `GV.PO-02`, `GV.RR-02`) and **COSO Principles 1 & 3**.
+- **Issue 2 — Absence of Pre-Decision Risk Assessment (`Risk Management` | Risk: HIGH / CRITICAL):** Launching products, vendors, or technology changes without standardized threat scoring or risk appetite gates exposes customer funds, data, and capital to preventable losses under **ISO 31000** and **COSO ERM**.
+- **Issue 3 — Unassigned Regulatory Tracking & Deadlines (`Compliance` | Risk: CRITICAL):** Operating without a named Compliance Owner, **Regulatory Obligations Register**, or **Master Compliance Calendar** creates acute exposure to missed statutory filings, regulatory sanctions, license risk, and banking-partner due-diligence rejection under **NIST CSF 2.0** (`GV.OC-03`) and **ISO 37301**.
+- **Board-Ready Ownership Architecture Delivered:** Produced an eight-clause **Enterprise GRC Charter** and eight-process **RACI Matrix** establishing unambiguous single-point accountability (**A**) for every control activity without requiring immediate headcount bloat.
+- **Agile Scaling Guardrails & Measurable 90-Day KPIs:** Designed a risk-proportionate operating model targeting `100%` logging of active regulatory deadlines (**Days 1–30**), `100%` pre-launch screening of high-risk initiatives and `<= 48-hour` turnaround on low-risk commercial changes (**Days 31–60**), and `>= 95%` staff policy attestation alongside the first **Quarterly GRC Board Pack** (**Days 61–90**).
+- **Consolidated Pre-Board Evidence Gap Register:** Documented **6 priority discovery gaps** (**Policy Inventory**, **Board Committee Structure**, **Quantitative Risk Appetite**, **Third-Party & ITGC Scope**, **Jurisdictional Regulatory Map**, and **GRC Tooling Infrastructure**) with concrete **Days 1–60** closure actions.
+
+## Author
+- **Name:** **Ola Bakinson**
+- **Location:** Toronto, Ontario, Canada
+- **Email:** `lekanbakinson@gmail.com`
+- **LinkedIn:** [linkedin.com/in/ola-bakinson](https://www.linkedin.com/in/ola-bakinson/)
+
+```
